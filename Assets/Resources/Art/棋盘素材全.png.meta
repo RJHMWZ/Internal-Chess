@@ -1,0 +1,623 @@
+fileFormatVersion: 2
+guid: 596a0c2e998c3b746883bbe057c6dcb8
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bg
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 420
+        width: 1036
+        height: 1063
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dba2dd1adc0c1b4db37caac4ad20bf2
+      internalID: 108388654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white_king
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 302
+        width: 74
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed9eb3920370c044950a8ee4cc07820
+      internalID: 100429985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white_queen
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 301
+        width: 74
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4be69c471072e547bc23f87ab1b100a
+      internalID: -774693721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white_rook
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 302
+        width: 74
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32ae5bae293ee844f9ef16c8bf740e3a
+      internalID: 259427725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white_bishop
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 302
+        width: 74
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b187e5c4c689b8438f0d3590d67c661
+      internalID: 1863948660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white_knight
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 302
+        width: 84
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd0426f63b4a0ba47904147d2d586d99
+      internalID: -1025761213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: white_pawn
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 302
+        width: 65
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31ae67020a4fc724b8cba05fc47068b5
+      internalID: -1152467924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_king
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 178
+        width: 74
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0adf9c0fdce41d40821a85976414b0b
+      internalID: -154132810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_queen
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 178
+        width: 80
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 448dc9ef61d68104a8f6fbfb85a7cd8b
+      internalID: -278125592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_rook
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 178
+        width: 74
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5553eab8f65b4e4593ef57844d7ac90
+      internalID: 1107932505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_bishop
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 179
+        width: 74
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f95c14d7ac5fae94a871ae61763777be
+      internalID: 1874560932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_knight
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 179
+        width: 84
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cb1c870d58bbd34a90449929aa2b891
+      internalID: 1168422189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_pawn
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 179
+        width: 65
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7780d75ed193e748a64fa65723d20a7
+      internalID: 975597680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TipBg
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 30
+        width: 123
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e2ab92f0a878d74c9184539fa04ed7f
+      internalID: 569161748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DangerousBg
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 25
+        width: 136
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 604aadeadc772f441ae023f4d4f14b4b
+      internalID: 1768016259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CanEatBg
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 17
+        width: 129
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08c379e37694c074a8c40306fbccd3be
+      internalID: 886787010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LastMoveBg
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 30
+        width: 119
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ba2d555da10ec44aaf093a6e6dacfe5
+      internalID: 1296158321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelectBg
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 20
+        width: 124
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be308527ae1cdd04d80dc648d6c5db43
+      internalID: 667916337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CanMoveBg
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 35
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6b4a80397a55e143a04e5771253ee84
+      internalID: 1835340653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Bg: 108388654
+      CanEatBg: 886787010
+      CanMoveBg: 1835340653
+      DangerousBg: 1768016259
+      LastMoveBg: 1296158321
+      SelectBg: 667916337
+      TipBg: 569161748
+      black_bishop: 1874560932
+      black_king: -154132810
+      black_knight: 1168422189
+      black_pawn: 975597680
+      black_queen: -278125592
+      black_rook: 1107932505
+      white_bishop: 1863948660
+      white_king: 100429985
+      white_knight: -1025761213
+      white_pawn: -1152467924
+      white_queen: -774693721
+      white_rook: 259427725
+      "\u68CB\u76D8\u7D20\u6750\u5168_1": -365730474
+      "\u68CB\u76D8\u7D20\u6750\u5168_14": -1296073044
+      "\u68CB\u76D8\u7D20\u6750\u5168_17": 212084119
+      "\u68CB\u76D8\u7D20\u6750\u5168_18": 1203946387
+      "\u68CB\u76D8\u7D20\u6750\u5168_19": -1276180495
+      "\u68CB\u76D8\u7D20\u6750\u5168_2": 991372290
+      "\u68CB\u76D8\u7D20\u6750\u5168_20": -483189178
+      "\u68CB\u76D8\u7D20\u6750\u5168_21": -319763275
+      "\u68CB\u76D8\u7D20\u6750\u5168_22": -1491999962
+      "\u68CB\u76D8\u7D20\u6750\u5168_24": -1857979762
+      "\u68CB\u76D8\u7D20\u6750\u5168_25": 301152018
+      "\u68CB\u76D8\u7D20\u6750\u5168_26": 1177949013
+      "\u68CB\u76D8\u7D20\u6750\u5168_27": 1238484966
+      "\u68CB\u76D8\u7D20\u6750\u5168_28": 1790837859
+      "\u68CB\u76D8\u7D20\u6750\u5168_29": -1896768536
+      "\u68CB\u76D8\u7D20\u6750\u5168_3": -1998780430
+      "\u68CB\u76D8\u7D20\u6750\u5168_31": 537049096
+      "\u68CB\u76D8\u7D20\u6750\u5168_32": -896245859
+      "\u68CB\u76D8\u7D20\u6750\u5168_33": 1096690966
+      "\u68CB\u76D8\u7D20\u6750\u5168_34": 1029759183
+      "\u68CB\u76D8\u7D20\u6750\u5168_37": -32186750
+      "\u68CB\u76D8\u7D20\u6750\u5168_39": 399255125
+      "\u68CB\u76D8\u7D20\u6750\u5168_41": -1752004609
+      "\u68CB\u76D8\u7D20\u6750\u5168_42": 1894992099
+      "\u68CB\u76D8\u7D20\u6750\u5168_43": -917278934
+      "\u68CB\u76D8\u7D20\u6750\u5168_44": -1235576108
+      "\u68CB\u76D8\u7D20\u6750\u5168_45": 606053248
+      "\u68CB\u76D8\u7D20\u6750\u5168_46": -909628237
+      "\u68CB\u76D8\u7D20\u6750\u5168_47": -1057249699
+      "\u68CB\u76D8\u7D20\u6750\u5168_48": -1553640621
+      "\u68CB\u76D8\u7D20\u6750\u5168_49": 793394544
+      "\u68CB\u76D8\u7D20\u6750\u5168_50": 1765996628
+      "\u68CB\u76D8\u7D20\u6750\u5168_51": 756909876
+      "\u68CB\u76D8\u7D20\u6750\u5168_52": 340185581
+      "\u68CB\u76D8\u7D20\u6750\u5168_53": 1939140511
+      "\u68CB\u76D8\u7D20\u6750\u5168_54": 1963994952
+      "\u68CB\u76D8\u7D20\u6750\u5168_55": 641993855
+      "\u68CB\u76D8\u7D20\u6750\u5168_56": -1803121538
+      "\u68CB\u76D8\u7D20\u6750\u5168_57": -1781484157
+      "\u68CB\u76D8\u7D20\u6750\u5168_58": 1616956744
+      "\u68CB\u76D8\u7D20\u6750\u5168_59": -1339320804
+      "\u68CB\u76D8\u7D20\u6750\u5168_60": 800966310
+      "\u68CB\u76D8\u7D20\u6750\u5168_61": 1591571058
+      "\u68CB\u76D8\u7D20\u6750\u5168_62": -210397246
+      "\u68CB\u76D8\u7D20\u6750\u5168_63": 555550975
+      "\u68CB\u76D8\u7D20\u6750\u5168_64": -470774427
+      "\u68CB\u76D8\u7D20\u6750\u5168_65": -1404148540
+      "\u68CB\u76D8\u7D20\u6750\u5168_66": 1673634105
+      "\u68CB\u76D8\u7D20\u6750\u5168_67": 199020499
+      "\u68CB\u76D8\u7D20\u6750\u5168_68": 369589210
+      "\u68CB\u76D8\u7D20\u6750\u5168_69": 638544635
+      "\u68CB\u76D8\u7D20\u6750\u5168_70": -1594843795
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
